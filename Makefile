@@ -1,4 +1,4 @@
-.PHONY: deps_table_update modified_only_fixup extra_style_checks quality style fixup fix-copies test test-examples codex claude clean-ai
+.PHONY: deps_table_update modified_only_fixup extra_style_checks quality style fixup fix-copies test test-examples codex claude clean-ai first-contribution-preflight
 
 # make sure to test the local checkout in scripts and not the pre-installed one (don't use quotes!)
 export PYTHONPATH = src
@@ -118,3 +118,8 @@ claude:
 
 clean-ai:
 	rm -rf .agents/skills .claude/skills
+
+# Day-one contribution hard gates (see .ai/skills/first-contribution/)
+
+first-contribution-preflight:
+	python .ai/skills/first-contribution/scripts/preflight.py

@@ -580,6 +580,7 @@ The repository keeps AI-agent configuration in [`.ai/`](https://github.com/huggi
   - [`.ai/modular.md`](https://github.com/huggingface/diffusers/blob/main/.ai/modular.md) — modular pipeline conventions and conversion checklist
   - [`.ai/review-rules.md`](https://github.com/huggingface/diffusers/blob/main/.ai/review-rules.md) — what reviewers look for
 - **Skills** (under [`.ai/skills/`](https://github.com/huggingface/diffusers/tree/main/.ai/skills), loaded on demand for specific tasks):
+  - `first-contribution` — day-one lane for good-first-issue, bug-fix, or small docs PRs (boundaries, quality checklist, CI path, multi-role packs; no preflight hard gate)
   - `model-integration` — adding a new model or pipeline to diffusers end-to-end (file structure, integration checklist, testing layout, weight conversion)
   - `self-review` — review your changes against the project rules before opening a PR
 - **Setup commands**:

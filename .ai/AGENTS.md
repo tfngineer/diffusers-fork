@@ -36,6 +36,7 @@ Strive to write code as simple and explicit as possible.
 
 Task-specific guides live in `.ai/skills/` and are loaded on demand by AI agents. Available skills include:
 
+- [first-contribution](./skills/first-contribution/SKILL.md) (good-first-issue / bug fix / small docs — day-one lane; run `make first-contribution-preflight`)
 - [model-integration](./skills/model-integration/SKILL.md) (adding/converting pipelines)
 - [self-review](./skills/self-review/SKILL.md) (pre-PR self-review against the project rules)
 

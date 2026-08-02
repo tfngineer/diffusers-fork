@@ -14,7 +14,7 @@ commit these notes as library files.
   - `path/a`
   - `path/b`
 - **Commands run:**
-  - `make first-contribution-preflight` → <result>
+  - quality checklist ([quality-gates.md](quality-gates.md)) → <notes>
   - `make quality` → <result>
   - `pytest …` → <result>
 - **Self-review:** READY | NEEDS CHANGES — <link or paste summary>
@@ -52,7 +52,7 @@ commit these notes as library files.
 ### DevOps
 - **Expected PR CI:** quality → repo consistency → fast CPU tests
   (and `pr_modular_tests.yml` if modular paths touched)
-- **Local green evidence:** preflight + quality + pytest (see Engineer pack)
+- **Local green evidence:** quality checklist + quality + pytest (see Engineer pack)
 - **Docs-only path filter note:** <n/a | pr_tests may not run>
 - **Rollback:** revert the merge commit on `main`
 ```

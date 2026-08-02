@@ -10,7 +10,7 @@ fix, or docs-only PR:
 
 1. Read and follow [`.ai/skills/first-contribution/SKILL.md`](../../.ai/skills/first-contribution/SKILL.md).
 2. Respect [`.ai/skills/first-contribution/boundaries.md`](../../.ai/skills/first-contribution/boundaries.md) — do not load or edit outside the approved trees.
-3. Run `make first-contribution-preflight` before self-review.
+3. Apply the quality checklist in [`.ai/skills/first-contribution/quality-gates.md`](../../.ai/skills/first-contribution/quality-gates.md) by hand before self-review — there is no preflight Make target or hard-gate script on this branch.
 4. For new models/pipelines, use `.ai/skills/model-integration/SKILL.md` instead — do not use this lane.
 
 Do not duplicate library conventions in `.cursor/`; `.ai/` is the source of truth.

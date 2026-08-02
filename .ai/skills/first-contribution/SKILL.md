@@ -16,6 +16,10 @@ PM, QA, and DevOps from the same run.
 For a **new model or pipeline**, stop and use
 [model-integration](../model-integration/SKILL.md) instead.
 
+This lane has **no preflight enforcement** — apply the quality checklist by hand,
+then run the local CI path and self-review. There is no hard-gate script or Make
+target that blocks the workflow.
+
 ## Progress
 
 ```
@@ -25,7 +29,7 @@ Task Progress:
 - [ ] 3. Load boundaries
 - [ ] 4. Scaffold
 - [ ] 5. Implement
-- [ ] 6. Preflight
+- [ ] 6. Quality checklist
 - [ ] 7. Self-review
 - [ ] 8. Emit role packs
 ```
@@ -86,28 +90,18 @@ Do not implement until the user accepts the scaffold (or clearly says to proceed
   no scope creep.
 - Stay inside the allowlist from step 3.
 - If you must edit a `# Copied from` block, plan to run `make fix-copies` before
-  preflight.
+  quality/style checks.
 - Do not edit `.ai/`, workflows, or unrelated modules.
 
-## 6. Preflight
+## 6. Quality checklist
 
 1. Read [quality-gates.md](quality-gates.md) and apply the checklist to the diff.
-2. Run:
+2. Run the local CI path from [ci-path.md](ci-path.md): at minimum `make style`
+   (or `make quality`) and targeted `pytest` for touched tests.
 
-```bash
-make first-contribution-preflight
-# or: python .ai/skills/first-contribution/scripts/preflight.py
-```
-
-Optional allowlist file (paths relative to repo root, one per line) if the issue
-scoped specific files:
-
-```bash
-python .ai/skills/first-contribution/scripts/preflight.py --allow-file /tmp/allow.txt
-```
-
-Fix until preflight exits 0. Then run the local CI path from [ci-path.md](ci-path.md):
-at minimum `make style` (or `make quality`) and targeted `pytest` for touched tests.
+There is no automated preflight script and no `make first-contribution-preflight`
+target on this branch. Treat the checklist as guidance, not a hard gate — fix
+issues you find, then continue to self-review.
 
 ## 7. Self-review
 
@@ -126,6 +120,6 @@ pastes them into the PR description or a comment.
 ## Additional resources
 
 - [boundaries.md](boundaries.md) — approved context and write trees
-- [quality-gates.md](quality-gates.md) — early mistake checklist
+- [quality-gates.md](quality-gates.md) — early mistake checklist (advisory)
 - [ci-path.md](ci-path.md) — local commands ↔ PR CI jobs
 - [role-packs.md](role-packs.md) — multi-audience templates

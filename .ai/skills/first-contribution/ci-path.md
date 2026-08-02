@@ -11,12 +11,11 @@ for a day-one PR.
 | `make fix-copies`; `python utils/check_dummies.py` (via fixup/consistency) | `check_repository_consistency` in `pr_tests.yml` (`check_copies`, `check_dummies`, support list, forward docstrings, deps table) |
 | `pytest <touched test files>` | Fast CPU jobs in `pr_tests.yml` (path-filtered on `src/`, `tests/`, etc.) |
 | Modular paths touched → run matching modular tests | `.github/workflows/pr_modular_tests.yml` |
-| Preflight + self-review notes in the PR | Aligns with `@claude` / `claude_review.yml` rubric (maintainer-triggered) |
+| Quality checklist + self-review notes in the PR | Aligns with `@claude` / `claude_review.yml` rubric (maintainer-triggered) |
 
 ## Minimum local sequence before opening a PR
 
 ```bash
-make first-contribution-preflight
 make style
 make quality
 # if you edited a # Copied from block:
@@ -25,6 +24,9 @@ pytest path/to/touched_test.py -q
 ```
 
 Paste the pytest command and relevant output into the QA role pack and PR body.
+
+There is no `make first-contribution-preflight` on this branch — apply
+[quality-gates.md](quality-gates.md) by hand instead.
 
 ## Path filters (what CI will actually run)
 

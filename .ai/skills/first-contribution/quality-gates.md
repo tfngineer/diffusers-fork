@@ -1,7 +1,8 @@
 # Quality gates (before self-review)
 
-Catch day-one mistakes early. Run the checklist, then
-`make first-contribution-preflight`. Fix hard failures before invoking
+Catch day-one mistakes early. Run this checklist by hand, then the local commands
+in [ci-path.md](ci-path.md). This lane has **no automated preflight enforcement** —
+nothing exits non-zero on these rules. Fix issues you find before invoking
 [self-review](../self-review/SKILL.md).
 
 ## Checklist
@@ -40,24 +41,7 @@ Catch day-one mistakes early. Run the checklist, then
 - [ ] `make style` or `make quality` clean for touched areas
 - [ ] Targeted `pytest` on touched test files (paste output into the QA pack)
 
-## What preflight enforces automatically
-
-See [scripts/preflight.py](scripts/preflight.py). Hard fail (exit 1) on:
-
-- Deny-listed path touches
-- Allowlist violations when `--allow-file` is provided
-- New `unittest.TestCase` / `@unittest.skip` in added test lines
-- New `@slow` / `RUN_SLOW` usage in added lines
-- `src/` changes with no `tests/` changes (unless `--docs-only`)
-- Anti-pattern hits in added lines (monkeypatch-of-component patterns, ephemeral
-  reviewer comments, deprecated `pipe.<config>` style notes)
-
-Soft warnings (exit 0 unless `--strict`):
-
-- No `Fixes #` / issue URL recorded via `--issue`
-- No test command recorded via `--test-cmd`
-
-## After preflight
+## After the checklist
 
 Hand off to [self-review](../self-review/SKILL.md) — same rubric as `@claude` CI.
-Do not treat preflight as a substitute for self-review.
+Do not treat this checklist as a substitute for self-review.

@@ -13,5 +13,6 @@ Read and follow the canonical skill only:
 
 **[`.ai/skills/first-contribution/SKILL.md`](../../../.ai/skills/first-contribution/SKILL.md)**
 
-Do not copy conventions into this file. Boundaries, quality gates, CI path, role packs,
-and preflight live under `.ai/skills/first-contribution/`.
+Do not copy conventions into this file. Boundaries, quality checklist, CI path, and
+role packs live under `.ai/skills/first-contribution/`. This branch has no preflight
+enforcement.

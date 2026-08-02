@@ -126,12 +126,12 @@ dmypy.json
 .vscode
 
 # Cursor (ignore local IDE state; keep checked-in first-contribution adapters)
-# .cursor/*
-# !.cursor/rules/
-# !.cursor/rules/first-contribution.mdc
-# !.cursor/skills/
-# !.cursor/skills/first-contribution/
-# !.cursor/skills/first-contribution/SKILL.md
+.cursor/*
+!.cursor/rules/
+!.cursor/rules/first-contribution.mdc
+!.cursor/skills/
+!.cursor/skills/first-contribution/
+!.cursor/skills/first-contribution/SKILL.md
 
 # Pycharm
 .idea
